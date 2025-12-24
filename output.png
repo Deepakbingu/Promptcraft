@@ -1,0 +1,34 @@
+/* Styling for header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    line-height: 60px;
+}
+
+/* Styling for footer */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+}
+
+/* Main content (scrollable area) */
+main {
+    margin-top: 60px;   /* same as header height */
+    margin-bottom: 50px; /* same as footer height */
+    padding: 20px;
+    height: calc(100vh - 110px); /* full height minus header & footer */
+    overflow-y: auto;  /* makes the content scroll */
+}
